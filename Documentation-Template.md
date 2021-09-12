@@ -28,4 +28,8 @@ Here's a basic usage example of the \<ComponentName> component:
   - \<Description of prop>
   - \<Type of prop>
 
+### Prop XXX
+  - \<Description of prop>
+  - \<Type of prop>
+
 Refer to this for an [example](https://chakra-ui.com/docs/form/input)
