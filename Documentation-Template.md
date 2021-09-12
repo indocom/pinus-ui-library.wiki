@@ -4,6 +4,8 @@ The \<ComponentName> component is a component that \<ComponentPurpose>
 ## Import
 \<Show how to import component>
 
+\<Link to source code>
+
 ## Usage (Optional)
 Here's a basic usage example of the \<ComponentName> component: 
 
